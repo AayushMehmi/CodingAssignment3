@@ -1,0 +1,15 @@
+body { background-color: #fff3b0; font-family: 'Josefin Sans', sans-serif; }
+.wrapper { display: flex; }
+.box { flex: 1; margin: 10px; padding: 10px; background-color: #ffe0a3; border-radius: 10px; }
+h1 { color: #ff8800; text-align: center; }
+h2 { color: #e67300; }
+h3 { color: #cc6600; }
+p { color: #333333; }
+li { color: #333333; }
+ul, ol { margin-left: 20px; }
+figure { background-color: #ffe0a3; padding: 10px; border-radius: 10px; }
+img { display: block; margin: auto; }
+figcaption { text-align: center; font-size: 12px; color: #555555; }
+fieldset { background-color: #ffe0a3; padding: 10px; margin-bottom: 15px; border-radius: 8px; }
+legend { font-weight: bold; }
+input { margin: 5px; padding: 5px; }
